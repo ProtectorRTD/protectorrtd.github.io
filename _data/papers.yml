@@ -15,7 +15,7 @@ want:
     authors: "Douglas Comer"
     year: 1979
     url: "https://carlosproal.com/ir/papers/p121-comer.pdf"
-    priority: soon
+    priority: now
 
   - title: "Access Path Selection in a Relational Database Management System"
     authors: "P. Griffiths Selinger, M. M. Astrahan, D. D. Chamberlin, R. A. Lorie, T. G. Price"
