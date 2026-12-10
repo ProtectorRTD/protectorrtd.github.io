@@ -11,17 +11,11 @@ want:
     year: 2005
     priority: soon
 
-  - title: "The Ubiquitous B-Tree"
-    authors: "Douglas Comer"
-    year: 1979
-    url: "https://carlosproal.com/ir/papers/p121-comer.pdf"
-    priority: now
-
   - title: "Access Path Selection in a Relational Database Management System"
     authors: "P. Griffiths Selinger, M. M. Astrahan, D. D. Chamberlin, R. A. Lorie, T. G. Price"
     year: 1979
     url: "https://courses.cs.duke.edu/compsci516/cps216/spring03/papers/selinger-etal-1979.pdf"
-    priority: soon
+    priority: now
 
   - title: "Monarch: Google's Planet-Scale In-Memory Time Series Database"
     authors: "Colin Adams, Luis Alonso et al."
@@ -108,6 +102,13 @@ read:
     year: 2005
     tier: S
     date: "2026-10"
+
+  - title: "The Ubiquitous B-Tree"
+    authors: "Douglas Comer"
+    year: 1979
+    url: "https://carlosproal.com/ir/papers/p121-comer.pdf"
+    tier: S
+    date: "2026-12"
 
   - title: "A Protocol for Packet Network Intercommunication"
     authors: "Vinton G. Cerf, Robert E. Kahn"
