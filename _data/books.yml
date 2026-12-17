@@ -26,4 +26,10 @@ want:
     isbn: "9783950307825"
     priority: now
 
+  - title: "Thinking in Systems: A Primer"
+    authors: "Donella H. Meadows"
+    year: 2008
+    isbn: "9781603580557"
+    priority: later
+
 read: []
