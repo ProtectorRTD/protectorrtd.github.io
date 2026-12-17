@@ -84,6 +84,12 @@ want:
     year: 2004
     priority: later
 
+  - title: "Determinism Is Not Enough: Making Parallel Programs Reliable with Stable Multithreading"
+    authors: "Junfeng Yang, Heming Cui, Jingyue Wu, Yang Tang, Gang Hu"
+    year: 2014
+    url: "https://www.cs.columbia.edu/~junfeng/papers/smt-cacm.pdf"
+    priority: later
+
 read:
   - title: "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure"
     authors: "Benjamin H. Sigelman, Luiz André Barroso, Mike Burrows et al."
