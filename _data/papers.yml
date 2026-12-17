@@ -90,6 +90,11 @@ want:
     url: "https://www.cs.columbia.edu/~junfeng/papers/smt-cacm.pdf"
     priority: later
 
+  - title: "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents"
+    authors: "Paul Barbaste, Tristan Darrigol, Germain Vu, Tom Wiltberger"
+    year: 2026
+    priority: later
+
 read:
   - title: "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure"
     authors: "Benjamin H. Sigelman, Luiz André Barroso, Mike Burrows et al."
