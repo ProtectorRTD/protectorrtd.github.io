@@ -100,6 +100,41 @@ want:
     year: 2010
     priority: later
 
+  - title: "The Google File System"
+    authors: "Sanjay Ghemawat, Howard Gobioff, Shun-Tak Leung"
+    year: 2003
+    priority: later
+
+  - title: "Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing"
+    authors: "Matei Zaharia, Mosharaf Chowdhury, Tathagata Das et al."
+    year: 2012
+    priority: later
+
+  - title: "Spark SQL: Relational Data Processing in Spark"
+    authors: "Michael Armbrust, Reynold S. Xin, Cheng Lian et al."
+    year: 2015
+    priority: later
+
+  - title: "Dremel: Interactive Analysis of Web-Scale Datasets"
+    authors: "Sergey Melnik, Andrey Gubarev, Jing Jing Long et al."
+    year: 2010
+    priority: later
+
+  - title: "The Snowflake Elastic Data Warehouse"
+    authors: "Benoit Dageville, Thierry Cruanes, Marcin Zukowski et al."
+    year: 2016
+    priority: later
+
+  - title: "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores"
+    authors: "Michael Armbrust, Tathagata Das, Liwen Sun et al."
+    year: 2020
+    priority: later
+
+  - title: "Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics"
+    authors: "Michael Armbrust, Ali Ghodsi, Reynold Xin, Matei Zaharia"
+    year: 2021
+    priority: later
+
 read:
   - title: "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure"
     authors: "Benjamin H. Sigelman, Luiz André Barroso, Mike Burrows et al."
