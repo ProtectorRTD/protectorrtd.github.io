@@ -95,6 +95,11 @@ want:
     year: 2026
     priority: later
 
+  - title: "The Hadoop Distributed File System"
+    authors: "Konstantin Shvachko, Hairong Kuang, Sanjay Radia, Robert Chansler"
+    year: 2010
+    priority: later
+
 read:
   - title: "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure"
     authors: "Benjamin H. Sigelman, Luiz André Barroso, Mike Burrows et al."
