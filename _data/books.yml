@@ -32,4 +32,24 @@ want:
     isbn: "9781603580557"
     priority: later
 
+  - title: "Database Internals: A Deep Dive into How Distributed Data Systems Work"
+    authors: "Alex Petrov"
+    year: 2019
+    isbn: "9781492040347"
+    priority: later
+
+  - title: "High Performance Browser Networking"
+    authors: "Ilya Grigorik"
+    year: 2013
+    url: "https://hpbn.co/"
+    isbn: "9781449344764"
+    priority: later
+
+  - title: "Software Engineering at Google: Lessons Learned from Programming Over Time"
+    authors: "Titus Winters, Tom Manshreck, Hyrum Wright"
+    year: 2020
+    url: "https://abseil.io/resources/swe-book"
+    isbn: "9781492082798"
+    priority: later
+
 read: []
